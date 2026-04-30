@@ -1,0 +1,6 @@
+interface:
+  display_name: "Bill Acceptance Summary"
+  short_description: "Create dynamic issuer and bank summaries from bill Excel exports."
+  default_prompt: "Use $bill-acceptance-summary to preserve the original bill detail sheet and add a dynamic issuer-bank summary sheet."
+policy:
+  allow_implicit_invocation: true

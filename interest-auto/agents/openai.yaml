@@ -1,0 +1,6 @@
+interface:
+  display_name: "interest_auto"
+  short_description: "Auto-fill monthly interest formulas."
+  default_prompt: "Use $interest-auto to fill monthly interest formulas in this workbook based on the judgment date."
+policy:
+  allow_implicit_invocation: true
